@@ -1,0 +1,37 @@
+/* Custom Styles for Entri Assignment */
+
+/* Hero Section Styling */
+.hero-section {
+    /* Set height to cover most of the screen */
+    min-height: 80vh; 
+    
+    /* Background Image Settings - Replace URL with local 'images/hero-bg.jpg' if needed */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://picsum.photos/1920/1080?random=5');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    /* Relative positioning for content */
+    position: relative;
+}
+
+/* Enhancing Card Hover Effects for Visual Appeal */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+
+/* Ensure images in About section are responsive and look good */
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Section Padding Consistency */
+section {
+    overflow: hidden; /* Prevents horizontal scroll on small devices if content overflows */
+}
